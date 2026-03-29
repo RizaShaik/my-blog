@@ -1,26 +1,32 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@300;400;600&display=swap');
-
-* {
+*, *::before, *::after {
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
 }
 
 body {
-  background-color: #f5f0e8;
-  color: #1a1a2e;
-  font-family: 'Source Sans 3', sans-serif;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: #f4f1ec;
+  color: #1e2a3a;
+  min-height: 100vh;
 }
 
-::-webkit-scrollbar {
-  width: 6px;
+img {
+  max-width: 100%;
+  display: block;
 }
-::-webkit-scrollbar-track {
-  background: #f5f0e8;
+
+button {
+  cursor: pointer;
+  font-family: inherit;
 }
-::-webkit-scrollbar-thumb {
-  background: #c84b31;
-  border-radius: 3px;
+
+a {
+  text-decoration: none;
+  color: inherit;
 }

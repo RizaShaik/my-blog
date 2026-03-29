@@ -2,17 +2,19 @@ import { Routes, Route } from 'react-router-dom'
 import Navbar from './components/Navbar'
 import Home from './pages/Home'
 import BlogDetail from './pages/BlogDetail'
+import './App.css'
 
 function App() {
   return (
-    <div className="min-h-screen bg-paper">
+    <div className="page-wrapper">
       <Navbar />
-      <main className="max-w-6xl mx-auto px-4 py-8">
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/blog/:id" element={<BlogDetail />} />
-        </Routes>
-      </main>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/blog/:id" element={<BlogDetail />} />
+      </Routes>
+      <footer className="site-footer">
+        University Blog Platform — Full Stack Assignment
+      </footer>
     </div>
   )
 }
