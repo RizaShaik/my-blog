@@ -2,7 +2,7 @@
 FROM node:18-alpine AS builder
 WORKDIR /app
 COPY package*.json ./
-RUN npm ci
+RUN npm install --omit=dev
 COPY . .
 
 # Build arg for API URL (can be overridden at build time)
